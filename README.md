@@ -76,6 +76,6 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 <sub>
 
-**Want the full Excel/PDF toolkit?** These checklists cover the essentials. The paid [Tender & RFP Bid-Winning Operating System](https://rusticridge.gumroad.com/l/tender-bid-os/LAUNCH25) from [Rustic Ridge](https://rusticridge.gumroad.com) adds an Excel bid workbook, a playbook and proposal templates. The link applies code `LAUNCH25` for 25% off.
+**Want the full Excel/PDF toolkit?** These checklists cover the essentials. The paid [Tender & RFP Bid-Winning Operating System](https://rusticridge.gumroad.com/l/tender-bid-os/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=b2b-rfp-bid-starter-kit) from [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=b2b-rfp-bid-starter-kit) adds an Excel bid workbook, a playbook and proposal templates. The link applies code `LAUNCH25` for 25% off.
 
 </sub>
