@@ -72,6 +72,10 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 [MIT](LICENSE) © 2026 Rustic Ridge. Use, adapt and share freely, including commercially.
 
+## Free printable companion
+
+Prefer a printable sheet for a bid/no-bid meeting? The free [Bid/No-Bid Decision Checklist (Tender & RFP)](https://rusticridge.gumroad.com/l/free-bid-no-bid-checklist?utm_source=github&utm_medium=readme&utm_campaign=free_checklist) is a 2-page PDF ($0). It walks through 5 knockout checks and 12 weighted criteria, then turns the result into GO, CONDITIONAL or NO-GO. It is a quick-start companion from the Tender & RFP Bid-Winning Operating System. The [bid/no-bid scoring matrix](checklists/bid-no-bid-scoring.md) in this repo is a separate Markdown sheet, with its own criteria and thresholds, and stays free to use here. If you later want the full workbook, it is one of the 10 toolkits in the [$149 All-Access Bundle](https://rusticridge.gumroad.com/l/all-access-bundle?utm_source=github&utm_medium=readme&utm_campaign=b2b-rfp-bid-starter-kit).
+
 ---
 
 <sub>
